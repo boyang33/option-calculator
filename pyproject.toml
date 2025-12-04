@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "option-calculator"
+version = "2.0.0"
+description = "一个完整的期权分析工具包，包含收益率计算和价格反推功能"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Apollo Yang", email = "apollo@example.com"}
+]
+keywords = ["options", "finance", "calculator", "yield", "pricing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://github.com/apollo/option-calculator"
+Documentation = "https://github.com/apollo/option-calculator#readme"
+Repository = "https://github.com/apollo/option-calculator.git"
+"Bug Tracker" = "https://github.com/apollo/option-calculator/issues"
+
+[project.scripts]
+option-yield = "option_calculator.yield_calculator:main"
+option-price = "option_calculator.price_calculator:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
